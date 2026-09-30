@@ -18,15 +18,16 @@ Abre `index.html` en un navegador. No requiere instalación, compilación ni car
 
 El repositorio local usa la rama `main`.
 
-1. Crea un repositorio vacío llamado `swan-web` en tu cuenta de GitHub. No añadas README, licencia ni `.gitignore` desde GitHub: estos archivos ya están aquí.
-2. Desde esta carpeta, sustituye `TU_USUARIO` por tu usuario real y ejecuta:
+El destino ya está configurado como `origin`:
+https://github.com/guilaanbu-hub/P-gina-web-de-Swan
+
+Para subir la versión local, abre una terminal en esta carpeta y ejecuta:
 
 ```sh
-git remote add origin https://github.com/TU_USUARIO/swan-web.git
 git push -u origin main
 ```
 
-Si prefieres una interfaz gráfica, añade esta carpeta como repositorio local en GitHub Desktop y utiliza «Publish repository».
+GitHub puede solicitar iniciar sesión. Si el repositorio remoto contiene cambios, intégralos antes de subir; no uses una subida forzada.
 
 ## Publicar en Vercel
 
