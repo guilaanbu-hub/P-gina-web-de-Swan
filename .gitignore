@@ -1,0 +1,17 @@
+# Configuración local de alojamiento
+.openai/
+.vercel/
+
+# Credenciales y archivos de entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencias, registros y archivos temporales
+node_modules/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
